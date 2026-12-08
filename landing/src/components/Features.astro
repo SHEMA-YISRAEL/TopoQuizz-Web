@@ -1,49 +1,422 @@
 ---
+const extras = [
+  {
+    title: 'Cinco materias',
+    text: 'Anatomía, Farmacología, Ginecología, Oftalmología y Cardiología, con más en camino.',
+  },
+  {
+    title: 'Modo cronómetro',
+    text: 'Practicá contra el reloj y mejorá tu velocidad antes del examen.',
+  },
+  {
+    title: 'Progreso por tema',
+    text: 'Mirá dónde fallás y dedicá tu tiempo a lo que más lo necesita.',
+  },
+  {
+    title: 'Tres niveles',
+    text: 'De preguntas básicas a temas avanzados.',
+  },
+  {
+    title: 'Ranking',
+    text: 'Sumá puntos y compará tu posición con otros estudiantes.',
+  },
+  {
+    title: 'Sin conexión',
+    text: 'Estudiá donde quieras, aunque no tengas internet.',
+  },
+];
 ---
 
 <section class="features" id="features">
   <div class="container">
-    <div class="sec-head">
-      <span class="sec-badge">¿Por qué <span class="brand-topo">Topo</span><span class="brand-quizz">Quizz</span>?</span>
-      <h2>Todo lo que necesitas para estudiar</h2>
-      <p>Diseñado para estudiantes de medicina</p>
+    <div class="sec-head feat-head">
+      <h2>Todo lo que necesitás para estudiar</h2>
+      <p>Hecho para estudiantes de medicina: practicá solo, con amigos o rumbo a tu residencia.</p>
     </div>
-    <div class="feat-grid">
-      <div class="feat-card">
-        <div class="feat-icon green">
-          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9.5 2A2.5 2.5 0 0112 4.5v15a2.5 2.5 0 01-4.96-.44 2.5 2.5 0 01-2.96-3.08 3 3 0 01-.34-5.58 2.5 2.5 0 011.32-4.24 2.5 2.5 0 011.44-4.66A2.5 2.5 0 019.5 2z"/><path d="M14.5 2A2.5 2.5 0 0112 4.5v15a2.5 2.5 0 004.96-.44 2.5 2.5 0 002.96-3.08 3 3 0 00.34-5.58 2.5 2.5 0 00-1.32-4.24 2.5 2.5 0 00-1.44-4.66A2.5 2.5 0 0014.5 2z"/></svg>
+
+    <div class="bento">
+      <!-- Duelos -->
+      <article class="feat-panel duel">
+        <div class="panel-copy">
+          <h3>Duelos multijugador</h3>
+          <p>Agregá amigos y desafialos a un duelo al mejor de 3 rondas, con 5 preguntas cada una. Gana quien sepa más.</p>
         </div>
-        <h3>2 materias disponibles</h3>
-        <p>Anatomía y Farmacología disponibles ahora. Semiología, Fisiología y más materias llegan muy pronto.</p>
-      </div>
-      <div class="feat-card dark">
-        <div class="feat-icon blue-d">
-          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+        <div class="duel-board" role="img" aria-label="Ejemplo de duelo: ronda 3 de 3, empatados 1 a 1">
+          <div class="duel-players">
+            <div class="duel-player">
+              <span class="duel-name">Tú</span>
+              <span class="duel-score">1</span>
+            </div>
+            <span class="duel-vs">vs</span>
+            <div class="duel-player right">
+              <span class="duel-name">Rival</span>
+              <span class="duel-score">1</span>
+            </div>
+          </div>
+          <div class="duel-rounds">
+            <span class="round won">Ronda 1</span>
+            <span class="round lost">Ronda 2</span>
+            <span class="round live">Ronda 3</span>
+          </div>
+          <p class="duel-meta">5 preguntas · 5 min por ronda</p>
         </div>
-        <h3>Modo Cronómetro</h3>
-        <p>Simula condiciones reales de quiz con temporizador. Entrena bajo presión y mejora tu velocidad.</p>
-      </div>
-      <div class="feat-card">
-        <div class="feat-icon red">
-          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/></svg>
+      </article>
+
+      <!-- Flashcards -->
+      <article class="feat-panel cards">
+        <div class="panel-copy">
+          <h3>Flashcards</h3>
+          <p>Repasá conceptos clave por materia y tema. Tocá la tarjeta para ver la respuesta.</p>
         </div>
-        <h3>Progreso Detallado</h3>
-        <p>Visualizá tu avance por tema, identificá tus puntos débiles y optimizá tu tiempo de estudio.</p>
-      </div>
-      <div class="feat-card">
-        <div class="feat-icon yellow">
-          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg>
+        <button type="button" class="flashcard" aria-pressed="false" aria-label="Flashcard de ejemplo. Tocá para dar vuelta.">
+          <span class="flashcard-inner">
+            <span class="flashcard-face front">
+              <small>Anatomía</small>
+              <strong>¿Qué nervio inerva el músculo deltoides?</strong>
+            </span>
+            <span class="flashcard-face back">
+              <small>Respuesta</small>
+              <strong>Nervio axilar</strong>
+            </span>
+          </span>
+        </button>
+      </article>
+
+      <!-- Residencias -->
+      <article class="feat-panel resi">
+        <div class="panel-copy">
+          <h3>Simulacros de residencia</h3>
+          <p>Prepará los exámenes de residencia médica de distintos países y armá cada simulacro a tu medida.</p>
         </div>
-        <h3>3 Niveles de Dificultad</h3>
-        <p>Desde preguntas básicas hasta temas avanzados.</p>
-      </div>
-      <div class="feat-card">
-        <div class="feat-icon green">
-          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="2" width="14" height="20" rx="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg>
+        <div class="resi-setup" role="img" aria-label="Ejemplo de configuración de un simulacro">
+          <div class="setup-row">
+            <span>Cantidad de preguntas</span>
+            <strong>40</strong>
+          </div>
+          <div class="setup-track"><span class="setup-fill"></span></div>
+          <div class="setup-row muted">
+            <span>Tiempo</span>
+            <span>Sin límite</span>
+          </div>
         </div>
-        <h3>Sin conexión</h3>
-        <p>Estudiá en cualquier lugar, sin necesidad de internet. Perfecta para usar en cualquier momento.</p>
-      </div>
+      </article>
+
+      <!-- Resto -->
+      <ul class="extras">
+        {extras.map(item => (
+          <li>
+            <strong>{item.title}</strong>
+            <span>{item.text}</span>
+          </li>
+        ))}
+      </ul>
     </div>
   </div>
 </section>
+
+<script>
+  document.querySelectorAll<HTMLButtonElement>('.flashcard').forEach((card) => {
+    card.addEventListener('click', () => {
+      const flipped = card.getAttribute('aria-pressed') === 'true';
+      card.setAttribute('aria-pressed', String(!flipped));
+    });
+  });
+</script>
+
+<style>
+  .features .feat-head {
+    align-items: flex-start;
+    text-align: left;
+    margin-bottom: 48px;
+  }
+  .features .feat-head h2 {
+    max-width: 620px;
+  }
+  .features .feat-head p {
+    max-width: 520px;
+  }
+
+  .bento {
+    display: grid;
+    grid-template-columns: repeat(12, 1fr);
+    gap: 20px;
+  }
+
+  .feat-panel {
+    border-radius: 28px;
+    padding: 36px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 32px;
+    min-height: 340px;
+  }
+  .feat-panel h3 {
+    font-family: var(--font);
+    font-size: 28px;
+    font-weight: 700;
+    letter-spacing: -0.01em;
+    line-height: 1.15;
+    margin-bottom: 10px;
+  }
+  .feat-panel p {
+    font-size: 15px;
+    line-height: 1.6;
+    max-width: 44ch;
+  }
+
+  /* ── Duelos ── */
+  .duel {
+    grid-column: span 7;
+    background: var(--navy);
+    color: var(--white);
+  }
+  .duel p {
+    color: var(--blue-pale);
+  }
+  .duel-board {
+    background: rgba(255, 255, 255, 0.07);
+    border: 1px solid rgba(168, 198, 221, 0.22);
+    border-radius: 18px;
+    padding: 20px 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+  .duel-players {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .duel-player {
+    display: flex;
+    align-items: baseline;
+    gap: 14px;
+  }
+  .duel-player.right {
+    flex-direction: row-reverse;
+  }
+  .duel-name {
+    font-weight: 600;
+    color: var(--blue-light);
+  }
+  .duel-score {
+    font-size: 56px;
+    font-weight: 700;
+    line-height: 1;
+    font-variant-numeric: tabular-nums;
+  }
+  .duel-vs {
+    font-size: 14px;
+    color: var(--blue-mid);
+  }
+  .duel-rounds {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+  }
+  .round {
+    padding: 8px 10px;
+    border-radius: 10px;
+    font-size: 13px;
+    font-weight: 600;
+    text-align: center;
+    background: rgba(255, 255, 255, 0.06);
+    color: var(--blue-light);
+  }
+  .round.won {
+    background: rgba(163, 204, 176, 0.22);
+    color: var(--green);
+  }
+  .round.lost {
+    background: rgba(242, 139, 130, 0.18);
+    color: var(--red);
+  }
+  .round.live {
+    background: var(--blue);
+    color: var(--navy-dark);
+  }
+  .duel-meta {
+    font-size: 13px !important;
+    color: var(--blue-light) !important;
+  }
+
+  /* ── Flashcards ── */
+  .cards {
+    grid-column: span 5;
+    background: var(--bone);
+    color: var(--ink);
+  }
+  .cards p {
+    color: var(--teal-dark);
+  }
+  .flashcard {
+    all: unset;
+    box-sizing: border-box;
+    display: block;
+    height: 150px;
+    perspective: 900px;
+    cursor: pointer;
+    border-radius: 18px;
+  }
+  .flashcard:focus-visible {
+    outline: 3px solid var(--energy-ink);
+    outline-offset: 4px;
+  }
+  .flashcard-inner {
+    position: relative;
+    display: block;
+    width: 100%;
+    height: 100%;
+    transform-style: preserve-3d;
+    transition: transform 0.5s cubic-bezier(0.3, 0.7, 0.2, 1);
+  }
+  .flashcard[aria-pressed='true'] .flashcard-inner {
+    transform: rotateY(180deg);
+  }
+  .flashcard-face {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 8px;
+    padding: 20px 24px;
+    border-radius: 18px;
+    backface-visibility: hidden;
+    -webkit-backface-visibility: hidden;
+    background: var(--white);
+    box-shadow: 0 10px 24px rgba(40, 49, 67, 0.12);
+  }
+  .flashcard-face small {
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--teal);
+  }
+  .flashcard-face strong {
+    font-size: 19px;
+    font-weight: 700;
+    line-height: 1.3;
+    color: var(--navy);
+  }
+  .flashcard-face.back {
+    transform: rotateY(180deg);
+    background: var(--blue);
+  }
+  .flashcard-face.back small,
+  .flashcard-face.back strong {
+    color: var(--navy-dark);
+  }
+
+  /* ── Residencias ── */
+  .resi {
+    grid-column: span 5;
+    background: var(--blue-pale);
+    color: var(--navy);
+  }
+  .resi p {
+    color: var(--teal-dark);
+  }
+  .resi-setup {
+    background: var(--white);
+    border-radius: 18px;
+    padding: 18px 22px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    box-shadow: 0 10px 24px rgba(40, 49, 67, 0.08);
+  }
+  .setup-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    font-size: 14px;
+    font-weight: 600;
+  }
+  .setup-row strong {
+    font-size: 28px;
+    font-weight: 700;
+    font-variant-numeric: tabular-nums;
+  }
+  .setup-row.muted {
+    font-weight: 500;
+    color: var(--teal);
+  }
+  .setup-track {
+    height: 8px;
+    border-radius: 8px;
+    background: var(--blue-pale);
+    overflow: hidden;
+  }
+  .setup-fill {
+    display: block;
+    width: 40%;
+    height: 100%;
+    background: var(--blue);
+    border-radius: 8px;
+  }
+
+  /* ── Resto ── */
+  .extras {
+    grid-column: span 7;
+    list-style: none;
+    padding: 4px 8px 0 24px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+  .extras li {
+    display: grid;
+    grid-template-columns: 170px 1fr;
+    gap: 20px;
+    align-items: baseline;
+    padding: 14px 0;
+    border-bottom: 1px solid var(--bone);
+  }
+  .extras li:last-child {
+    border-bottom: none;
+  }
+  .extras strong {
+    font-size: 16px;
+    font-weight: 700;
+    color: var(--navy);
+  }
+  .extras span {
+    font-size: 14px;
+    line-height: 1.5;
+    color: var(--teal);
+  }
+
+  @media (max-width: 1024px) {
+    .duel,
+    .cards,
+    .resi,
+    .extras {
+      grid-column: span 12;
+    }
+    .extras {
+      padding: 8px 0 0;
+    }
+  }
+  @media (max-width: 640px) {
+    .feat-panel {
+      padding: 26px 22px;
+      min-height: 0;
+    }
+    .feat-panel h3 {
+      font-size: 24px;
+    }
+    .duel-score {
+      font-size: 44px;
+    }
+    .extras li {
+      grid-template-columns: 1fr;
+      gap: 4px;
+    }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .flashcard-inner {
+      transition: none;
+    }
+  }
+</style>

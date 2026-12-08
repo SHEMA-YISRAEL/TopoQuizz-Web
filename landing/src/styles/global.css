@@ -474,6 +474,23 @@ body {
 .store-btn.gplay:hover small {
   color: #8ab0d0; /* PRIMARY.400 */
 }
+/* Hero (fondo claro): botones de tienda oscuros para contrastar */
+.hero .store-btn.gplay {
+  background: var(--navy);
+  color: var(--white);
+  box-shadow: 0 4px 14px rgba(40, 49, 67, 0.25);
+}
+.hero .store-btn.gplay small {
+  color: var(--blue-pale);
+}
+.hero .store-btn.gplay:hover {
+  background: var(--navy-dark);
+  color: var(--white);
+  box-shadow: 0 8px 24px rgba(40, 49, 67, 0.35);
+}
+.hero .store-btn.gplay:hover small {
+  color: var(--blue-light);
+}
 .hero-right {
   flex-shrink: 0;
   display: flex;

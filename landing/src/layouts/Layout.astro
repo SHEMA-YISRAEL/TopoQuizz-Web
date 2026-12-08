@@ -8,7 +8,7 @@ interface Props {
 
 const {
   title = 'TopoQuizz — El Quiz Médico para Estudiantes',
-  description = 'Domina la medicina con TopoQuizz. Preguntas de Anatomía, Farmacología y más. Practica, aprende y repasa.',
+  description = 'Domina la medicina con TopoQuizz. Preguntas de Anatomía, Farmacología y más, duelos multijugador, simulacros de residencia y flashcards. Disponible en App Store y Google Play.',
 } = Astro.props;
 
 const siteUrl = 'https://topoquizz.com';
@@ -32,6 +32,10 @@ const jsonLd = {
       "screenshot": `${siteUrl}/screenshots/quizz.png`,
       "featureList": [
         "Preguntas de Anatomía y Farmacología",
+        "Duelos multijugador con amigos",
+        "Simulacros de residencia médica por país",
+        "Flashcards de estudio",
+        "Ranking de estudiantes",
         "Modo cronómetro",
         "3 niveles de dificultad",
         "Progreso detallado",

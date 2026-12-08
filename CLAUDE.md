@@ -38,7 +38,7 @@ No hay scripts de lint ni tests configurados.
 Todo el contenido está hardcodeado en los componentes — sin CMS, API ni base de datos. Valores clave:
 - Preguntas de demo: `QuizDemo.astro`
 - Estadísticas de la app: `Stats.astro`
-- Links de App Store / Play Store: actualmente `"#"` (pendientes del lanzamiento beta)
+- Links de tiendas: App Store y Play Store definidos en `index.astro` (`appStoreUrl`, `playStoreUrl`); `AllMyLinks` usa `PUBLIC_APP_STORE_URL` con fallback a la URL real
 
 ### Animaciones
 

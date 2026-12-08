@@ -1,8 +1,9 @@
 ---
 interface Props {
   playStoreUrl: string;
+  appStoreUrl: string;
 }
-const { playStoreUrl } = Astro.props;
+const { playStoreUrl, appStoreUrl } = Astro.props;
 ---
 
 <footer class="footer">
@@ -24,7 +25,7 @@ const { playStoreUrl } = Astro.props;
       </div>
       <div class="footer-col">
         <strong>DESCARGA</strong>
-        <span class="footer-soon">App Store · Muy pronto</span>
+        <a href={appStoreUrl} target="_blank" rel="noopener noreferrer">App Store</a>
         <a href={playStoreUrl} target="_blank" rel="noopener noreferrer">Google Play</a>
       </div>
       <div class="footer-col">

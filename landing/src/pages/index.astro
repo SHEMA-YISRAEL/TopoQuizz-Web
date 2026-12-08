@@ -11,18 +11,19 @@ import Download from '../components/Download.astro';
 import Footer from '../components/Footer.astro';
 
 const playStoreUrl = 'https://play.google.com/store/apps/details?id=com.topoquizz';
+const appStoreUrl = 'https://apps.apple.com/us/app/topoquizz/id6836917945';
 ---
 
 <Layout>
-  <Header playStoreUrl={playStoreUrl} />
-  <Hero playStoreUrl={playStoreUrl} />
+  <Header />
+  <Hero playStoreUrl={playStoreUrl} appStoreUrl={appStoreUrl} />
   <Stats />
   <SocialProof />
   <Features />
   <Screenshots />
   <HowItWorks />
-  <Download playStoreUrl={playStoreUrl} />
-  <Footer playStoreUrl={playStoreUrl} />
+  <Download playStoreUrl={playStoreUrl} appStoreUrl={appStoreUrl} />
+  <Footer playStoreUrl={playStoreUrl} appStoreUrl={appStoreUrl} />
 </Layout>
 
 <script>
@@ -35,7 +36,7 @@ const playStoreUrl = 'https://play.google.com/store/apps/details?id=com.topoquiz
     });
   }, { threshold: 0.12 });
 
-  const selectors = ['.sec-head', '.feat-card', '.stat', '.step', '.dl-left', '.social-card', '.social-empty', '.ss-item'];
+  const selectors = ['.sec-head', '.feat-card', '.feat-panel', '.stat', '.step', '.dl-left', '.social-card', '.social-empty', '.ss-item'];
   selectors.forEach(sel => {
     document.querySelectorAll(sel).forEach((el, i) => {
       el.classList.add('anim-item');

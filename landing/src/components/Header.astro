@@ -1,8 +1,4 @@
 ---
-interface Props {
-  playStoreUrl: string;
-}
-const { playStoreUrl } = Astro.props;
 ---
 
 <header class="header">
@@ -18,7 +14,7 @@ const { playStoreUrl } = Astro.props;
       <a href="#como-funciona">Cómo funciona</a>
       <a href="#descargar">Descargar</a>
     </nav>
-    <a href={playStoreUrl} class="btn-cta">
+    <a href="#descargar" class="btn-cta">
       <span class="btn-cta-label">Prueba la App</span>
     </a>
   </div>
